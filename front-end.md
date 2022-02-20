@@ -2,5 +2,5 @@
 - vue 3
 - vuetify
 
-### TODO List
-- mock test 구축
+### TODO
+- [ ] mock test 구축
