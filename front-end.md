@@ -1,7 +1,7 @@
-### 기술 스택
+# 기술 스택
 - vue 3
 - vuetify
 - typescript
 
-### TODO
+# TODO
 - [ ] mock test 구축
