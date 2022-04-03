@@ -4,4 +4,4 @@
 - typescript
 
 # TODO
-- [v] mock test 구축
+- [x] mock test 구축
